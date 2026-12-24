@@ -4,7 +4,7 @@ const App = () => {
   return (
     <div>
       <h1 className="text-2xl text-blue-900 font-bold text-center mt-4">
-        TIC TOC TOE
+        TIC-TAC-TOE GAME
       </h1>
     </div>
   );
